@@ -1,0 +1,21 @@
+# Obsidian local UI state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+
+# Secrets/env/private material
+.env
+*.pem
+*.key
+secrets/
+private/
+
+# Large/generated local artifacts
+.cache/
+exports/

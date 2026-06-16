@@ -1,0 +1,12 @@
+.DS_Store
+.env
+*.pem
+*.key
+*.sqlite
+*.duckdb
+*.db
+__pycache__/
+.pytest_cache/
+.tmp/
+dist/
+node_modules/

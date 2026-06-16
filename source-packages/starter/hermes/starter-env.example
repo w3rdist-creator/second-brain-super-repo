@@ -1,0 +1,8 @@
+# Copy relevant lines into ~/.hermes/.env and replace placeholders.
+
+OBSIDIAN_VAULT_PATH=/Users/YOUR_MAC_USERNAME/Documents/Second Brain
+
+# Discord is configured through `hermes gateway setup` when possible.
+# If editing env manually, use your own token and numeric user ID.
+DISCORD_BOT_TOKEN=PASTE_THEIR_DISCORD_BOT_TOKEN_HERE
+DISCORD_ALLOWED_USERS=PASTE_THEIR_NUMERIC_DISCORD_USER_ID_HERE

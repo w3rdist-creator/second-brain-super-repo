@@ -1,0 +1,15 @@
+# Example only. Prefer `hermes setup`, `hermes model`, and `hermes tools`.
+# Do not paste secrets here.
+
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+
+compression:
+  enabled: true
+
+agent:
+  max_turns: 90
+
+approvals:
+  mode: manual
